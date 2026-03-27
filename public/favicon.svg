@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A8A"/>
+      <stop offset="100%" stop-color="#FF7FA3"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="32" height="32" rx="8" fill="url(#pg)"/>
+  <!-- Cat icon (lucide-style, white, centered) -->
+  <g transform="translate(6,6)" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Cat head outline -->
+    <path d="M4 14C4 9.58 7.58 6 12 6C16.42 6 20 9.58 20 14V17C20 18.1 19.1 19 18 19H6C4.9 19 4 18.1 4 17V14Z"/>
+    <!-- Left ear -->
+    <path d="M4 12L2 7L7 10"/>
+    <!-- Right ear -->
+    <path d="M20 12L22 7L17 10"/>
+    <!-- Eyes -->
+    <circle cx="9" cy="13" r="1" fill="white" stroke="none"/>
+    <circle cx="15" cy="13" r="1" fill="white" stroke="none"/>
+    <!-- Nose -->
+    <path d="M12 15.5L11 17H13L12 15.5Z" fill="white" stroke="none"/>
+    <!-- Whiskers left -->
+    <line x1="4" y1="15" x2="8" y2="15.5"/>
+    <line x1="4" y1="16.5" x2="8" y2="16.5"/>
+    <!-- Whiskers right -->
+    <line x1="20" y1="15" x2="16" y2="15.5"/>
+    <line x1="20" y1="16.5" x2="16" y2="16.5"/>
+  </g>
+</svg>

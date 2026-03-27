@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    background: #ffffff;
+    color: #1a1a2e;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .gradient-pink {
+    background: linear-gradient(135deg, #FF5A8A 0%, #FF7FA3 100%);
+  }
+  .gradient-pink-light {
+    background: linear-gradient(135deg, #FFF1F5 0%, #FFE4ED 100%);
+  }
+  .text-gradient-pink {
+    background: linear-gradient(135deg, #FF5A8A, #FF7FA3);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .shadow-pink-soft {
+    box-shadow: 0 10px 30px rgba(255, 90, 138, 0.15);
+  }
+  .shadow-pink-card {
+    box-shadow: 0 4px 20px rgba(255, 90, 138, 0.10);
+  }
+  .shadow-pink-hover {
+    box-shadow: 0 16px 40px rgba(255, 90, 138, 0.22);
+  }
+}
