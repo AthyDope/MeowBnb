@@ -24,10 +24,10 @@ const philosophy = [
 ]
 
 const lifeImages = [
-  { src: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600&q=80', alt: 'Cat on pink bed' },
-  { src: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600&q=80',    alt: 'Cats together' },
-  { src: 'https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=600&q=80', alt: 'Cat in sunlight' },
-  { src: 'https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?w=600&q=80',    alt: 'Fluffy cat resting' },
+  { src: '/images/life-1.png', alt: 'Cat on pink bed' },
+  { src: '/images/life-2.png', alt: 'Cat playing' },
+  { src: '/images/life-3.png', alt: 'Cat sleeping' },
+  { src: '/images/life-4.png', alt: 'Cat being cared for' },
 ]
 
 const testimonials = [
@@ -76,7 +76,7 @@ export default function About() {
             </motion.div>
             <motion.div className="rounded-3xl overflow-hidden shadow-pink-soft aspect-[4/3] bg-pink-100"
               variants={fadeRight} initial="hidden" animate="visible">
-              <motion.img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=800&q=80" alt="Person holding cat"
+              <motion.img src="/images/about-hero.png" alt="Person holding cat"
                 className="w-full h-full object-cover"
                 initial={{ scale: 1.06 }} animate={{ scale: 1 }} transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }} />
             </motion.div>
@@ -88,7 +88,7 @@ export default function About() {
           <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
             <motion.div className="relative rounded-3xl overflow-hidden shadow-pink-soft aspect-[4/3] bg-pink-100"
               variants={fadeLeft} initial="hidden" whileInView="visible" viewport={viewportOnce}>
-              <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=800&q=80" alt="Cats on pink blanket" className="w-full h-full object-cover" />
+              <img src="/images/about-story.png" alt="Cats on pink blanket" className="w-full h-full object-cover" />
               <motion.div className="absolute bottom-4 right-4 bg-white rounded-xl shadow-pink-soft px-4 py-2.5 flex items-center gap-2.5 border border-pink-100"
                 initial={{ opacity: 0, scale: 0.8 }} whileInView={{ opacity: 1, scale: 1 }} viewport={viewportOnce} transition={{ delay: 0.4 }}>
                 <div className="w-8 h-8 bg-pink-50 rounded-lg flex items-center justify-center">

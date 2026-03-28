@@ -24,7 +24,7 @@ export default function Footer() {
         {/* Brand */}
         <div className="flex flex-col gap-4">
           <div className="flex items-center gap-2">
-            <img src="/favicon.svg" alt="Meowbnb logo" className="w-8 h-8" />
+            <img src="/images/logo.png" alt="Meowbnb" className="h-8 w-auto brightness-0 invert" />
             <div>
               <p className="text-lg font-bold text-gradient-pink">Meowbnb</p>
               <p className="text-[10px] text-pink-400 uppercase tracking-widest">Luxury Cat Boarding</p>

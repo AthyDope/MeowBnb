@@ -7,18 +7,18 @@ import Footer from '../components/layout/Footer'
 import { fadeUp, staggerContainer, scaleIn, viewportOnce } from '../hooks/useAnimations'
 
 const images = [
-  { src: 'https://images.unsplash.com/photo-1513245543132-31f507417b26?w=600&q=80', alt: 'Cat in cozy basket bed',       category: 'Rooms',     tall: false },
-  { src: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600&q=80', alt: 'Orange cat on pink blanket',   category: 'Rooms',     tall: true  },
-  { src: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600&q=80',    alt: 'Cat play area with furniture', category: 'Play Area', tall: false },
-  { src: 'https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=600&q=80', alt: 'Two cats by the window',       category: 'Rooms',     tall: true  },
-  { src: 'https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=600&q=80', alt: 'Cat food bowls',               category: 'Food',      tall: false },
-  { src: 'https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?w=600&q=80',    alt: 'Fluffy cat on pink cushion',   category: 'Rooms',     tall: false },
-  { src: 'https://images.unsplash.com/photo-1533743983669-94fa5c4338ec?w=600&q=80', alt: 'Cat resting in sunlight',      category: 'Rooms',     tall: false },
-  { src: 'https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=600&q=80', alt: 'Cat play room',                category: 'Play Area', tall: true  },
-  { src: 'https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=600&q=80', alt: 'Toy basket for cats',          category: 'Play Area', tall: false },
-  { src: 'https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?w=600&q=80', alt: 'Cat sleeping on soft bed',     category: 'Rooms',     tall: false },
-  { src: 'https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&q=80', alt: 'Cat looking out window',       category: 'Rooms',     tall: false },
-  { src: 'https://images.unsplash.com/photo-1611915387288-fd8d2f5f928b?w=600&q=80', alt: 'Cat with food bowl',           category: 'Food',      tall: false },
+  { src: '/images/g-rooms-1.png', alt: 'Cat in cozy basket bed',       category: 'Rooms',     tall: false },
+  { src: '/images/g-rooms-2.png', alt: 'Orange cat on pink blanket',   category: 'Rooms',     tall: true  },
+  { src: '/images/g-play-1.png',  alt: 'Cat play area with furniture', category: 'Play Area', tall: false },
+  { src: '/images/g-rooms-3.png', alt: 'Two cats by the window',       category: 'Rooms',     tall: true  },
+  { src: '/images/g-food-1.png',  alt: 'Cat food bowls',               category: 'Food',      tall: false },
+  { src: '/images/g-rooms-4.png', alt: 'Fluffy cat on pink cushion',   category: 'Rooms',     tall: false },
+  { src: '/images/g-rooms-5.png', alt: 'Cat resting in sunlight',      category: 'Rooms',     tall: false },
+  { src: '/images/g-play-2.png',  alt: 'Cat play room',                category: 'Play Area', tall: true  },
+  { src: '/images/g-play-3.png',  alt: 'Toy basket for cats',          category: 'Play Area', tall: false },
+  { src: '/images/g-rooms-6.png', alt: 'Cat sleeping on soft bed',     category: 'Rooms',     tall: false },
+  { src: '/images/g-rooms-7.png', alt: 'Cat looking out window',       category: 'Rooms',     tall: false },
+  { src: '/images/g-food-2.png',  alt: 'Cat with food bowl',           category: 'Food',      tall: false },
 ]
 
 const filters = ['All', 'Rooms', 'Play Area', 'Food']

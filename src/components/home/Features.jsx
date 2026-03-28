@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion'
-import { Home, Dumbbell, UtensilsCrossed, Camera, HeartPulse, PawPrint } from 'lucide-react'
+import { Home, Gamepad2, UtensilsCrossed, Camera, Stethoscope, PawPrint } from 'lucide-react'
 import { staggerContainer, scaleIn, fadeUp, viewportOnce } from '../../hooks/useAnimations'
 
 const features = [
   { icon: Home,           color: 'text-pink-500',   bg: 'bg-pink-50',   title: 'Cage-Free Home',   desc: 'Your cat roams freely in a clean, secure, home environment.' },
-  { icon: Dumbbell,       color: 'text-purple-500', bg: 'bg-purple-50', title: 'Toys & Play Area',  desc: 'Fun play zones with toys, scratchers, and cozy hideouts.' },
+  { icon: Gamepad2,       color: 'text-purple-500', bg: 'bg-purple-50', title: 'Toys & Play Area',  desc: 'Fun play zones with toys, scratchers, and cozy hideouts.' },
   { icon: UtensilsCrossed,color: 'text-orange-500', bg: 'bg-orange-50', title: 'Premium Food',      desc: 'High-quality, nutritious meals as per your instructions.' },
   { icon: Camera,         color: 'text-sky-500',    bg: 'bg-sky-50',    title: 'Daily Updates',     desc: 'Get photos & videos to know your cat is happy and safe.' },
-  { icon: HeartPulse,     color: 'text-rose-500',   bg: 'bg-rose-50',   title: '24/7 Care',         desc: 'Round-the-clock attention and emergency support.' },
+  { icon: Stethoscope,    color: 'text-rose-500',   bg: 'bg-rose-50',   title: '24/7 Vet Care',     desc: 'Round-the-clock attention and emergency vet support.' },
 ]
 
 export default function Features() {

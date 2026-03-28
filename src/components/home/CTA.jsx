@@ -19,7 +19,7 @@ export default function CTA() {
           viewport={viewportOnce}
         >
           <img
-            src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=700&q=80"
+            src="/images/cta-cat.png"
             alt="Happy cat"
             className="w-full h-full object-cover"
           />

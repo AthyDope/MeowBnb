@@ -4,11 +4,11 @@ import { Images, Home, Dumbbell, UtensilsCrossed } from 'lucide-react'
 import { staggerContainer, scaleIn, fadeUp, viewportOnce } from '../../hooks/useAnimations'
 
 const images = [
-  { src: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600&q=80', alt: 'Cat on cozy bed',  span: 'row-span-2' },
-  { src: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600&q=80',    alt: 'Cats playing' },
-  { src: 'https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=600&q=80', alt: 'Cat in sunlight' },
-  { src: 'https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?w=600&q=80',    alt: 'Fluffy cat' },
-  { src: 'https://images.unsplash.com/photo-1533743983669-94fa5c4338ec?w=600&q=80', alt: 'Cat resting' },
+  { src: '/images/gallery-1.png', alt: 'Cat on cozy bed',  span: 'row-span-2' },
+  { src: '/images/gallery-2.png', alt: 'Cats playing' },
+  { src: '/images/gallery-3.png', alt: 'Cat in sunlight' },
+  { src: '/images/gallery-4.png', alt: 'Premium food bowls' },
+  { src: '/images/gallery-5.png', alt: 'Cat resting on sofa' },
 ]
 
 export default function GalleryPreview() {

@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { ShieldCheck, HeartHandshake, SprayCan, Camera, PawPrint } from 'lucide-react'
+import { ShieldCheck, HeartHandshake, Droplets, Camera, PawPrint } from 'lucide-react'
 import { fadeLeft, fadeRight, staggerContainer, fadeUp, viewportOnce } from '../../hooks/useAnimations'
 
 const checks = [
   { icon: ShieldCheck,    text: 'Stress-free, 100% cage-free home' },
   { icon: HeartHandshake, text: 'Personalized care & cuddle time' },
-  { icon: SprayCan,       text: 'Safe, sanitized & cat-proof space' },
+  { icon: Droplets,       text: 'Safe, sanitized & cat-proof space' },
   { icon: Camera,         text: 'Regular updates with photos & videos' },
 ]
 
@@ -24,7 +24,7 @@ export default function AboutSnippet() {
           viewport={viewportOnce}
         >
           <img
-            src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=800&q=80"
+            src="/images/about-cats.png"
             alt="Cats in cozy home"
             className="w-full h-full object-cover"
           />

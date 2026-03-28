@@ -20,11 +20,7 @@ export default function Navbar() {
 
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 shrink-0">
-          <img src="/favicon.svg" alt="Meowbnb logo" className="w-8 h-8" />
-          <div className="leading-tight">
-            <span className="text-xl font-bold text-gradient-pink">Meowbnb</span>
-            <p className="text-[10px] text-pink-400 font-medium tracking-widest uppercase -mt-0.5">Luxury Cat Boarding</p>
-          </div>
+          <img src="/images/logo.png" alt="Meowbnb" className="h-9 w-auto" />
         </Link>
 
         {/* Desktop Nav */}

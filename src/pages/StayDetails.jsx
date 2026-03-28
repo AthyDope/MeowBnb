@@ -13,11 +13,11 @@ import { fadeUp, fadeLeft, fadeRight, staggerContainer, scaleIn, viewportOnce } 
 const PRICE = 999
 
 const galleryImages = [
-  { src: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?w=900&q=80', alt: 'Cat on pink bed' },
-  { src: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500&q=80',   alt: 'Cat play area' },
-  { src: 'https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=500&q=80', alt: 'Cat in sunlight' },
-  { src: 'https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?w=500&q=80',   alt: 'Fluffy cat' },
-  { src: 'https://images.unsplash.com/photo-1533743983669-94fa5c4338ec?w=500&q=80', alt: 'Cat resting' },
+  { src: '/images/stay-main.png', alt: 'Cat on pink bed' },
+  { src: '/images/stay-2.png',    alt: 'Cat play area' },
+  { src: '/images/stay-3.png',    alt: 'Cat grooming' },
+  { src: '/images/stay-4.png',    alt: 'Premium cat food' },
+  { src: '/images/stay-5.png',    alt: 'Cozy cat nook' },
 ]
 
 const amenities = [
@@ -239,7 +239,7 @@ export default function StayDetails() {
             </span>
             <div className="grid grid-cols-1 md:grid-cols-2 items-center">
               <div className="h-52 md:h-64 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=700&q=80" alt="Sleeping cat" className="w-full h-full object-cover" />
+                <img src="/images/contact-cat.png" alt="Sleeping cat" className="w-full h-full object-cover" />
               </div>
               <div className="p-8 flex flex-col gap-4 items-start">
                 <h3 className="text-2xl font-bold text-gray-900">Have Questions? Contact Us Anytime</h3>
